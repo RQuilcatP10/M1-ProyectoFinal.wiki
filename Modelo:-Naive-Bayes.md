@@ -4,7 +4,7 @@ Naïve Bayes o el Ingenuo Bayes es uno de los algoritmos más simples y poderoso
 
 El clasificador Naive Bayes asume que el efecto de una característica particular en una clase es independiente de otras características. Por ejemplo, un solicitante de préstamo es deseable o no dependiendo de sus ingresos, historial de préstamos y transacciones anteriores, edad y ubicación. Incluso si estas características son interdependientes, estas características se consideran de forma independiente. Esta suposición simplifica la computación, y por eso se considera ingenua. Esta suposición se denomina independencia condicional de clase.
 
-![naivebayes](https://github.com/RQuilcatP10/M1-ProyectoFinal/blob/master/Otros/M1NaiveBayes1.png)
+![naivebayes](https://github.com/RQuilcatP10/M1-ProyectoFinal/blob/master/Otros/M1NaiveBayes1.jpg)
 
 Donde:
 
