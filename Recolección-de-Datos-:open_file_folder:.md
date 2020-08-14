@@ -1,4 +1,3 @@
-### RECOLECCIÓN DE DATOS :open_file_folder:
 Para la fase de recolección de datos, usaremos la red social Twitter, la cual nos permitirá extraer la información con respecto a los tweets que realizan los usuarios. Esto será posible con la afiliación del usuario al programa Developers de Twitter.
 
 ![TwitterDeveloper](https://github.com/RQuilcatP10/M1-ProyectoFinal/blob/master/Otros/M1Imagen1.PNG)
